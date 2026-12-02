@@ -1,11 +1,11 @@
-package cn.paradisemc.hotbarmanager.listeners;
+package cn.openrealm.hotbarmanager.listeners;
 
 import com.andrei1058.bedwars.api.arena.GameState;
 import com.andrei1058.bedwars.api.events.gameplay.GameStateChangeEvent;
 import com.andrei1058.bedwars.api.events.player.PlayerReSpawnEvent;
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.utils.FileManager;
-import cn.paradisemc.hotbarmanager.utils.HotbarUtils;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.utils.FileManager;
+import cn.openrealm.hotbarmanager.utils.HotbarUtils;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;

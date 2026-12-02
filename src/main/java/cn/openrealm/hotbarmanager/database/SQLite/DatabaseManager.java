@@ -1,4 +1,4 @@
-package cn.paradisemc.hotbarmanager.database.SQLite;
+package cn.openrealm.hotbarmanager.database.SQLite;
 
 import java.sql.Connection;
 

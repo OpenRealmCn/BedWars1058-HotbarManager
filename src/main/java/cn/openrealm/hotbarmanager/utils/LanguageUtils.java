@@ -1,4 +1,4 @@
-package cn.paradisemc.hotbarmanager.utils;
+package cn.openrealm.hotbarmanager.utils;
 
 import com.andrei1058.bedwars.api.BedWars;
 import com.andrei1058.bedwars.proxy.BedWarsProxy;

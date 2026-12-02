@@ -1,8 +1,8 @@
-package cn.paradisemc.hotbarmanager.listeners;
+package cn.openrealm.hotbarmanager.listeners;
 
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.database.CustomPlayer;
-import cn.paradisemc.hotbarmanager.utils.PlayerDataStore;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.database.CustomPlayer;
+import cn.openrealm.hotbarmanager.utils.PlayerDataStore;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;

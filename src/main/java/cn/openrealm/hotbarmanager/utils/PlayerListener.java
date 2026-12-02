@@ -1,4 +1,4 @@
-package cn.paradisemc.hotbarmanager.utils;
+package cn.openrealm.hotbarmanager.utils;
 
 public class PlayerListener {
     private static String user = null;

@@ -1,9 +1,9 @@
-package cn.paradisemc.hotbarmanager.guis;
+package cn.openrealm.hotbarmanager.guis;
 
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.utils.FileManager;
-import cn.paradisemc.hotbarmanager.utils.HotbarUtils;
-import cn.paradisemc.hotbarmanager.utils.ItemUtils;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.utils.FileManager;
+import cn.openrealm.hotbarmanager.utils.HotbarUtils;
+import cn.openrealm.hotbarmanager.utils.ItemUtils;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.Material;

@@ -1,8 +1,8 @@
-package cn.paradisemc.hotbarmanager.commands;
+package cn.openrealm.hotbarmanager.commands;
 
 import com.andrei1058.bedwars.BedWars;
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.guis.ManagerGUI;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.guis.ManagerGUI;
 import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;

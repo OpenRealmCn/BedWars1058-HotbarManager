@@ -1,7 +1,7 @@
-package cn.paradisemc.hotbarmanager.database;
+package cn.openrealm.hotbarmanager.database;
 
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.utils.FileManager;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.utils.FileManager;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;

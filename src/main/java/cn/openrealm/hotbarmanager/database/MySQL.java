@@ -1,4 +1,4 @@
-package cn.paradisemc.hotbarmanager.database;
+package cn.openrealm.hotbarmanager.database;
 
 import com.andrei1058.bedwars.api.BedWars;
 import com.zaxxer.hikari.HikariConfig;

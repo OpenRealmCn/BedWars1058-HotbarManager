@@ -1,6 +1,6 @@
-package cn.paradisemc.hotbarmanager.database.SQLite;
+package cn.openrealm.hotbarmanager.database.SQLite;
 
-import cn.paradisemc.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.HotbarManager;
 
 import java.io.File;
 import java.io.IOException;

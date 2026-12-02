@@ -1,4 +1,4 @@
-package cn.paradisemc.hotbarmanager.database;
+package cn.openrealm.hotbarmanager.database;
 
 import java.util.HashMap;
 import java.util.Map;

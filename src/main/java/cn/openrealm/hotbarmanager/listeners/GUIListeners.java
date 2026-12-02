@@ -1,14 +1,14 @@
-package cn.paradisemc.hotbarmanager.listeners;
+package cn.openrealm.hotbarmanager.listeners;
 
 import com.andrei1058.bedwars.BedWars;
 import com.andrei1058.bedwars.shop.ShopManager;
 import com.andrei1058.bedwars.shop.quickbuy.PlayerQuickBuyCache;
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.guis.ManagerGUI;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.guis.ManagerGUI;
 import de.tr7zw.changeme.nbtapi.NBTItem;
-import cn.paradisemc.hotbarmanager.utils.FileManager;
-import cn.paradisemc.hotbarmanager.utils.HotbarUtils;
-import cn.paradisemc.hotbarmanager.utils.ItemUtils;
+import cn.openrealm.hotbarmanager.utils.FileManager;
+import cn.openrealm.hotbarmanager.utils.HotbarUtils;
+import cn.openrealm.hotbarmanager.utils.ItemUtils;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.Material;

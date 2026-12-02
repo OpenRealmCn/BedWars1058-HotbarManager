@@ -1,11 +1,11 @@
-package cn.paradisemc.hotbarmanager.listeners;
+package cn.openrealm.hotbarmanager.listeners;
 
 import com.andrei1058.bedwars.api.events.shop.ShopBuyEvent;
 import com.andrei1058.bedwars.api.language.Language;
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.guis.ManagerGUI;
-import cn.paradisemc.hotbarmanager.utils.FileManager;
-import cn.paradisemc.hotbarmanager.utils.HotbarSet;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.guis.ManagerGUI;
+import cn.openrealm.hotbarmanager.utils.FileManager;
+import cn.openrealm.hotbarmanager.utils.HotbarSet;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;

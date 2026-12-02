@@ -1,7 +1,7 @@
-package cn.paradisemc.hotbarmanager.utils;
+package cn.openrealm.hotbarmanager.utils;
 
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.database.CustomPlayer;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.database.CustomPlayer;
 import org.bukkit.configuration.file.YamlConfiguration;
 
 import java.io.File;

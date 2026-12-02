@@ -1,9 +1,9 @@
-package cn.paradisemc.hotbarmanager.commands;
+package cn.openrealm.hotbarmanager.commands;
 
 import com.andrei1058.bedwars.BedWars;
-import cn.paradisemc.hotbarmanager.HotbarManager;
-import cn.paradisemc.hotbarmanager.database.MySQL;
-import cn.paradisemc.hotbarmanager.utils.FileManager;
+import cn.openrealm.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.database.MySQL;
+import cn.openrealm.hotbarmanager.utils.FileManager;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;

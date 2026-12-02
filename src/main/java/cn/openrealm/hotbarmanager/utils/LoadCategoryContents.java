@@ -1,10 +1,10 @@
-package cn.paradisemc.hotbarmanager.utils;
+package cn.openrealm.hotbarmanager.utils;
 
 import com.andrei1058.bedwars.api.arena.shop.IContentTier;
 import com.andrei1058.bedwars.shop.ShopManager;
 import com.andrei1058.bedwars.shop.main.CategoryContent;
 import com.andrei1058.bedwars.shop.main.ShopCategory;
-import cn.paradisemc.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.HotbarManager;
 import org.bukkit.Material;
 
 import java.util.ArrayList;

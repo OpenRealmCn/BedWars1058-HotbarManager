@@ -1,6 +1,6 @@
-package cn.paradisemc.hotbarmanager.utils;
+package cn.openrealm.hotbarmanager.utils;
 
-import cn.paradisemc.hotbarmanager.HotbarManager;
+import cn.openrealm.hotbarmanager.HotbarManager;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
