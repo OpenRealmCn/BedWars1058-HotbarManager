@@ -1,0 +1,92 @@
+#################################################################################################
+# BedWars1058-HotbarManager Configs                                                             #
+#################################################################################################
+
+# If You Ever Face Any Issue , You Can Enable This and Send The Debug Info to Pro_Nil For fixing it
+debug: false
+
+# Enable This Option if you want to show glass in the selection gui selection slots
+show-glass-for-slots: false
+
+
+#################################################################################################
+# BW PROXY / BUNGEE SETTINGS                                                                    #
+#################################################################################################
+
+# If You Want to Use This Plugin on Bungee/BW Proxy , You need to have a MySQL DATABASE Connected To your BedWars1058
+Bw-proxy-support: false
+#################################################################################################
+# MANAGER GUI SETTINGS                                                                          #
+#################################################################################################
+
+#Settings for Manager Gui , placeholder available : {slot} , {category} , the placeholders are only for HotBar Present Items Lore
+Manager-gui:
+
+
+  #Block Category Settings
+
+  enable-blocks-category: true
+  blocks-category-item: HARD_CLAY
+  blocks-category-item-data: 0
+
+  #Melee Category Settings
+
+  enable-melee-category: true
+  melee-category-item: GOLD_SWORD
+  melee-category-item-data: 0
+
+  #Tools Category Settings
+
+  enable-tools-category: true
+  tools-category-item: IRON_PICKAXE
+  tools-category-item-data: 0
+
+  # Ranged Category Settings
+
+  enable-ranged-category: true
+  ranged-category-item: BOW
+  ranged-category-item-data: 0
+
+  # Potions Category Settings
+
+  enable-potions-category: true
+  potions-category-item: BREWING_STAND_ITEM
+  potions-category-item-data: 0
+
+
+  #Utility Category Settings
+
+  enable-utility-category: true
+  utility-category-item: TNT
+  utility-category-item-data: 0
+
+
+  #Compass Category Settings
+
+  enable-compass-category: true
+  compass-category-item: COMPASS
+  compass-category-item-data: 0
+
+
+  # Back Button Settings
+
+  enable-back-button: true
+  back-button-item: ARROW
+  back-button-item-data: 0
+
+
+  # Reset Button Settings
+
+  enable-hotbar-reset-button: true
+  hotbar-reset-button-item: BARRIER
+  hotbar-reset-button-item-data: 0
+
+
+
+
+#################################################################################################
+# SHOP SETTINGS                                                                                 #
+#################################################################################################
+
+hotbar-manager-opener-shop-material: BLAZE_POWDER
+hotbar-manager-opener-shop-slot: "53"

@@ -1,0 +1,47 @@
+plugins {
+    id 'java'
+    id("com.gradleup.shadow") version "9.3.1"
+}
+
+group = 'cn.paradisemc'
+version = '1.4.5'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/' }
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+    maven { url = 'https://repo.codemc.io/repository/maven-public/' }
+    maven { url 'https://repo.andrei1058.dev/releases/' }
+}
+
+dependencies {
+    compileOnly("org.spigotmc:spigot-api:1.8.8-R0.1-SNAPSHOT")
+
+    implementation 'com.zaxxer:HikariCP:7.0.2'
+    implementation 'de.tr7zw:item-nbt-api:2.14.1'
+    implementation 'org.slf4j:slf4j-simple:2.0.17'
+
+    compileOnly(fileTree(dir: 'libs', include: ['*.jar']))
+}
+
+shadowJar {
+    archiveClassifier.set('')
+
+    relocate 'com.zaxxer.hikari', 'cn.paradisemc.hotbarmanager.libs.hikari'
+    relocate 'de.tr7zw.changeme.nbtapi', 'cn.paradisemc.hotbarmanager.libs.nbtapi'
+    relocate 'org.slf4j', 'cn.paradisemc.hotbarmanager.libs.slf4j'
+
+    minimize()
+}
+
+build.dependsOn shadowJar
+
+test {
+    useJUnitPlatform()
+}

@@ -1,0 +1,17 @@
+main: cn.paradisemc.hotbarmanager.HotbarManager
+name: BedWars1058-HotbarManager
+author: jiuxian_baka
+version: 1.4.5
+description: Feature Packed HotBar Manager for BedWars1058.
+softdepend: [ BedWars1058 , BedWars1058-Compass , BedWarsProxy ]
+commands:
+  hbmreload:
+    description: Reload Config
+    usage: /<command>
+    aliases: hotbarreload
+    permission: hbm.reload
+  hbm:
+    description: Open manager in lobby
+    usage: /<command>
+    aliases: hotbar
+    permission: hbm.lobby.open
